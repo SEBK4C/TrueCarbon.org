@@ -1,0 +1,9 @@
+The fonts in this folder are distributed under the SIL Open Font License, Version 1.1.
+https://openfontlicense.org
+
+Bricolage Grotesque — Copyright 2022 The Bricolage Grotesque Project Authors
+(https://github.com/ateliertriay/bricolage)
+
+Source Serif 4 — Copyright 2014-2023 Adobe (http://www.adobe.com/), with Reserved Font
+Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States
+and/or other countries.
